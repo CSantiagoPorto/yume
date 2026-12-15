@@ -1,4 +1,4 @@
-package com.example.yume.ui.theme
+package com.carla.yume.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
