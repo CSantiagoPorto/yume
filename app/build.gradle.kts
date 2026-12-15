@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.yume"
+    namespace = "com.carla.yume"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.yume"
+        applicationId = "com.carla.yume"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
